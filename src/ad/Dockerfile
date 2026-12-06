@@ -9,6 +9,7 @@ RUN chmod +x ./gradlew
 RUN ./gradlew
 RUN ./gradlew downloadRepos
 
+##This is copy commands is for to copy the proto file from ./pb folder beacuse instrucations made like this
 COPY . .
 COPY ./pb ./proto
 RUN chmod +x ./gradlew
